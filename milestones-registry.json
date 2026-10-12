@@ -1,0 +1,16 @@
+{
+  "milestones": [
+    {
+      "id": "m1",
+      "slug": "local-delivery-preview",
+      "title": "Active Delivery Time: a local development preview",
+      "timestamp": "2026-10-12T15:35:31.594Z",
+      "page": "Milestone-m1-local-delivery-preview.md",
+      "images": [
+        "images/m1/desktop.png",
+        "images/m1/issue-evidence.png",
+        "images/m1/phone.png"
+      ]
+    }
+  ]
+}
