@@ -1,6 +1,19 @@
 {
   "milestones": [
     {
+      "id": "m2",
+      "slug": "weekly-trends-and-aging",
+      "title": "Weekly delivery trends and active-work aging",
+      "timestamp": "2026-10-13T12:43:07.007Z",
+      "page": "Milestone-m2-weekly-trends-and-aging.md",
+      "images": [
+        "images/m2/weekly-trend.png",
+        "images/m2/weekly-tied-evidence.png",
+        "images/m2/active-aging.png",
+        "images/m2/narrow-weekly-evidence.png"
+      ]
+    },
+    {
       "id": "m1",
       "slug": "local-delivery-preview",
       "title": "Active Delivery Time: a local development preview",
