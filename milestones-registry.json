@@ -1,6 +1,18 @@
 {
   "milestones": [
     {
+      "id": "m3",
+      "slug": "hosted-weekly-aging",
+      "title": "Weekly delivery and active work aging in development",
+      "timestamp": "2026-10-24T17:54:18.283Z",
+      "page": "Milestone-m3-hosted-weekly-aging.md",
+      "images": [
+        "images/m3/m3-summary.png",
+        "images/m3/m3-weekly-evidence.png",
+        "images/m3/m3-aging.png"
+      ]
+    },
+    {
       "id": "m2",
       "slug": "weekly-trends-and-aging",
       "title": "Weekly delivery trends and active-work aging",
